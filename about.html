@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - Distoversity</title>
+  <link rel="stylesheet" href="style.css" />
+
+<style>
+@media (max-width: 768px) {
+  header {
+    height: 60px !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+  }
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: white;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+  }
+  .menu-toggle {
+    display: block;
+    cursor: pointer;
+  }
+}
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  color: #333;
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const toggle = document.createElement('div');
+  toggle.className = 'menu-toggle';
+  toggle.innerHTML = '☰';
+  const header = document.querySelector('header');
+  if (header) header.prepend(toggle);
+  toggle.addEventListener('click', () => {
+    const nav = document.querySelector('nav ul');
+    if (nav) nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+  });
+});
+</script>
+
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="distoversity logo final.png" alt="Diztoversity Logo" />
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="partners.html">Partners</a></li>
+          <li><a href="students.html">Students</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero fade-in">
+    <div class="hero--bg">
+      <div class="container">
+        <h1>💫 About Distoversity</h1>
+        <p>
+          Every student deserves honest, smart, and simple education guidance.  
+          Distoversity makes it happen — blending human mentorship and AI through Eduveer.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OUR STORY ================= -->
+  <section class="fade-in">
+    <div class="inner">
+      <div class="container about-section">
+        <div class="about-text">
+          <h2 class="section-title">💫 Our Story</h2>
+          <p>
+            Distoversity was born from a simple idea — that every student deserves transparent, honest, and smart education guidance.  
+            In a world full of confusion and fake promises, we became the bridge between students and opportunities — connecting them with verified universities and empowering them with AI-powered counselling through Eduveer.
+          </p>
+        </div>
+        <img src="story.png" alt="Our Story" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MISSION & VISION ================= -->
+  <section class="fade-in">
+    <div class="inner">
+      <div class="container">
+        <h2 class="section-title">🎯 Our Mission & Vision</h2>
+        <div class="grid">
+          <div class="card fade-in">
+            <h3>Our Mission</h3>
+            <p>
+              To make education guidance transparent, tech-driven, and personal for every learner — helping them choose the best online or international programs that fit their goals and lifestyle.
+            </p>
+          </div>
+          <div class="card fade-in">
+            <h3>Our Vision</h3>
+            <p>
+              To create a world where every student — from small towns to metro cities — gets equal access to authentic information, expert counsellors, and real growth opportunities.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MEET EDUVEER ================= -->
+  <section class="fade-in">
+    <div class="inner">
+      <div class="container about-section">
+        <div class="about-text">
+          <h2 class="section-title">🤖 Meet Eduveer</h2>
+          <p>
+            Eduveer is the heart of Distoversity 💙 — your friendly AI counsellor who speaks in Hinglish and helps you find your dream university.  
+            Available 24x7, Eduveer combines technology and human support to make your counselling journey smooth, personalized, and stress-free.
+          </p>
+        </div>
+        <img src="eduveer.png" alt="Eduveer AI Counsellor" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY CHOOSE US ================= -->
+  <section class="fade-in">
+    <div class="inner">
+      <div class="container">
+        <h2 class="section-title">🌟 Why Choose Distoversity</h2>
+        <div class="grid">
+          <div class="card fade-in">
+            <img src="quality.png" alt="Quality Education" />
+            <h3>Quality Education</h3>
+            <p>Partnered with top universities offering UGC-approved courses.</p>
+          </div>
+          <div class="card fade-in">
+            <img src="transparency.png" alt="Transparency" />
+            <h3>Transparency</h3>
+            <p>We believe in honest, bias-free counselling for every student.</p>
+          </div>
+          <div class="card fade-in">
+            <img src="ai_support.png.png" alt="AI Counselling" />
+            <h3>AI + Human Support</h3>
+            <p>Eduveer provides smart guidance backed by real counsellors.</p>
+          </div>
+          <div class="card fade-in">
+            <img src="global.png" alt="Global Reach" />
+            <h3>Global Reach</h3>
+            <p>Study in India or abroad — we connect you with the best options.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="fade-in">
+    <div class="inner">
+      <div class="container">
+        <h2 class="section-title">🚀 Join Distoversity Today</h2>
+        <p>
+          Whether you're a student looking for guidance or a partner seeking growth,  
+          Distoversity provides the platform, support, and mentorship you need to succeed.
+        </p>
+        <button class="btn-primary">🎯 Talk to Eduveer</button>
+        <button class="btn-secondary">📘 Get Started</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Distoversity. All rights reserved. | Powered by AI | Guided by Eduveer</p>
+    </div>
+  </footer>
+
+  <!-- ================= CHAT BUTTON ================= -->
+  <button class="chat-btn">💬 Chat with Eduveer</button>
+
+  <!-- ================= JS ================= -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const faders = document.querySelectorAll(".fade-in");
+      const options = { threshold: 0.18 };
+      const appearOnScroll = new IntersectionObserver(function (entries, observer) {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, options);
+      faders.forEach((fader) => appearOnScroll.observe(fader));
+    });
+  </script>
+
+<!-- Eduveer Chat Bot Floating Button -->
+<style>
+#eduveerChatBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 22px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+#eduveerChatBtn:hover { background-color: #0056b3; }
+#eduveerChatWindow {
+  display: none;
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 360px;
+  height: 520px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  z-index: 1001;
+}
+#closeChatBtn {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  font-size: 18px;
+  background: transparent;
+  border: none;
+  color: #333;
+  cursor: pointer;
+  z-index: 1002;
+}
+@media (max-width: 768px) {
+  #eduveerChatWindow {
+    width: 90%;
+    height: 70%;
+    right: 5%;
+  }
+}
+</style>
+
+<button id="eduveerChatBtn">Eduveer Chat Bot 💬</button>
+<div id="eduveerChatContainer" style="position:relative;">
+  <iframe id="eduveerChatWindow" src=""></iframe>
+  <button id="closeChatBtn" style="display:none;">×</button>
+</div>
+
+<script>
+const chatBtn = document.getElementById('eduveerChatBtn');
+const chatFrame = document.getElementById('eduveerChatWindow');
+const closeBtn = document.getElementById('closeChatBtn');
+chatBtn.addEventListener('click', () => {
+  chatFrame.src = 'https://cdn.botpress.cloud/webchat/v3.3/shareable.html?configUrl=https://files.bpcontent.cloud/2025/10/01/07/20251001071159-IS87HKLT.json';
+  chatFrame.style.display = 'block';
+  closeBtn.style.display = 'block';
+});
+closeBtn.addEventListener('click', () => {
+  chatFrame.src = '';
+  chatFrame.style.display = 'none';
+  closeBtn.style.display = 'none';
+});
+</script>
+
+</body>
+</html>
